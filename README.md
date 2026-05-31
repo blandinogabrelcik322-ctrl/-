@@ -1,2 +1,2 @@
-# -
-111
+# opencode
+print"hello,world"
